@@ -1,0 +1,148 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: Verdana, sans-serif;
+    background-color: #f2f2f2;
+    color: #222;
+}
+
+/* header */
+header {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    align-items: center;
+    gap: 10px;
+    padding: 15px 40px;
+    background-color: #17408b;
+    color: white;
+    border-bottom: 5px solid #c9082a;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin-right: 18px;
+}
+
+nav a:hover {
+    text-decoration: underline;
+}
+
+/* banner */
+.banner {
+    text-align: center;
+    padding: 60px 20px;
+    background-color: #222;
+    color: white;
+}
+
+.banner p {
+    margin: 12px 0 22px;
+}
+
+/* product sections */
+section {
+    max-width: 1000px;
+    margin: 0 auto;
+    padding: 40px 20px 0;
+}
+
+section h2 {
+    margin-bottom: 20px;
+    border-bottom: 2px solid #17408b;
+    padding-bottom: 6px;
+}
+
+.products {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+}
+
+.product {
+    flex: 1;
+    min-width: 250px;
+    background-color: white;
+    border: 1px solid #ccc;
+    padding: 15px;
+    text-align: center;
+}
+
+.product img {
+    width: 100%;
+    height: 230px;
+    object-fit: contain;
+    margin-bottom: 10px;
+}
+
+.product h3 {
+    font-size: 17px;
+    margin-bottom: 5px;
+}
+
+.product p {
+    font-size: 14px;
+    color: #555;
+}
+
+.product .price {
+    font-size: 18px;
+    font-weight: bold;
+    color: #222;
+    margin: 10px 0;
+}
+
+.btn {
+    display: inline-block;
+    background-color: #c9082a;
+    color: white;
+    padding: 9px 22px;
+    border: none;
+    border-radius: 4px;
+    text-decoration: none;
+    font-family: inherit;
+    cursor: pointer;
+}
+
+.btn:hover {
+    background-color: #9e0621;
+}
+
+/* order form */
+form {
+    display: flex;
+    flex-direction: column;
+    max-width: 450px;
+    margin: 0 auto;
+}
+
+label {
+    font-size: 14px;
+    margin-bottom: 4px;
+}
+
+input, select, textarea {
+    padding: 8px;
+    margin-bottom: 14px;
+    border: 1px solid #aaa;
+    font-family: inherit;
+}
+
+footer {
+    margin-top: 40px;
+    padding: 20px;
+    text-align: center;
+    background-color: #17408b;
+    color: white;
+    font-size: 13px;
+    line-height: 2;
+}

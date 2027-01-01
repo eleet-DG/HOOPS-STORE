@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Hoops Store - NBA Merch</title>
+    <link rel="stylesheet" href="hoopsstore.css">
+</head>
+<body>
+
+    <!-- top bar -->
+    <header>
+        <h1>Hoops Store</h1>
+        <nav>
+            <a href="#home">Home</a>
+            <a href="#jerseys">Jerseys</a>
+            <a href="#shoes">Shoes</a>
+            <a href="#balls">Balls</a>
+            <a href="#order">Order</a>
+        </nav>
+    </header>
+
+    <div class="banner" id="home">
+        <h2>NBA merch for real fans</h2>
+        <p>Jerseys, sneakers and basketballs in one place.</p>
+        <a href="#jerseys" class="btn">Shop now</a>
+    </div>
+
+    <!-- jerseys -->
+    <section id="jerseys">
+        <h2>Jerseys</h2>
+        <div class="products">
+            <div class="product">
+                <img src="images/curry.png" alt="Stephen Curry jersey">
+                <h3>Stephen Curry #30</h3>
+                <p>Golden State Warriors</p>
+                <p class="price">₹5,999</p>
+                <a href="#order" class="btn">Buy</a>
+            </div>
+            <div class="product">
+                <img src="images/lebron.png" alt="LeBron James jersey">
+                <h3>LeBron James #23</h3>
+                <p>Philadelphia 76ers</p>
+                <p class="price">₹6,499</p>
+                <a href="#order" class="btn">Buy</a>
+            </div>
+            <div class="product">
+                <img src="images/luka.png" alt="Luka Doncic jersey">
+                <h3>Luka Doncic #77</h3>
+                <p>Los Angeles Lakers</p>
+                <p class="price">₹5,999</p>
+                <a href="#order" class="btn">Buy</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- shoes -->
+    <section id="shoes">
+        <h2>Shoes</h2>
+        <div class="products">
+            <div class="product">
+                <img src="images/kobe6.png" alt="Nike Kobe 6 shoes">
+                <h3>Nike Kobe 6 Protro</h3>
+                <p>Low top, great grip</p>
+                <p class="price">₹16,999</p>
+                <a href="#order" class="btn">Buy</a>
+            </div>
+            <div class="product">
+                <img src="images/lebronshoe.png" alt="Nike LeBron 23 shoes">
+                <h3>Nike LeBron 23</h3>
+                <p>Extra cushioning</p>
+                <p class="price">₹18,999</p>
+                <a href="#order" class="btn">Buy</a>
+            </div>
+            <div class="product">
+                <img src="images/curry13.png" alt="Curry 13 shoes">
+                <h3>Curry 13</h3>
+                <p>Light and quick</p>
+                <p class="price">₹14,999</p>
+                <a href="#order" class="btn">Buy</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- balls and other items -->
+    <section id="balls">
+        <h2>Balls and more</h2>
+        <div class="products">
+            <div class="product">
+                <img src="images/wilson.png" alt="Wilson NBA game ball">
+                <h3>Wilson NBA Game Ball</h3>
+                <p>Size 7, leather</p>
+                <p class="price">₹17,999</p>
+                <a href="#order" class="btn">Buy</a>
+            </div>
+            <div class="product">
+                <img src="images/outdoor.png" alt="Wilson WNBA outdoor basketball">
+                <h3>Wilson WNBA Outdoor Ball</h3>
+                <p>Size 7, rubber</p>
+                <p class="price">₹1,499</p>
+                <a href="#order" class="btn">Buy</a>
+            </div>
+            <div class="product">
+                <img src="images/cap.png" alt="Golden State Warriors cap">
+                <h3>Warriors Cap</h3>
+                <p>Adjustable strap</p>
+                <p class="price">₹999</p>
+                <a href="#order" class="btn">Buy</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- order form -->
+    <section id="order">
+        <h2>Place your order</h2>
+        <form action="#home">
+            <label for="name">Name</label>
+            <input type="text" id="name" required>
+
+            <label for="email">Email</label>
+            <input type="email" id="email" required>
+
+            <label for="item">Product</label>
+            <select id="item" required>
+                <option value="">Select a product</option>
+                <option>Stephen Curry Jersey</option>
+                <option>LeBron James Jersey</option>
+                <option>Luka Doncic Jersey</option>
+                <option>Nike Kobe 6 Protro</option>
+                <option>Nike LeBron 23</option>
+                <option>Curry 13</option>
+                <option>Wilson NBA Game Ball</option>
+                <option>Wilson WNBA Outdoor Ball</option>
+                <option>Warriors Cap</option>
+            </select>
+
+            <label for="size">Size (for jerseys and shoes)</label>
+            <input type="text" id="size" placeholder="e.g. M or UK 9">
+
+            <label for="address">Address</label>
+            <textarea id="address" rows="3" required></textarea>
+
+            <button type="submit" class="btn">Place order</button>
+        </form>
+    </section>
+
+    <footer>
+        <p>Made by: Piyush Pal | Admission No:2026B01010868</p>
+        <p>Wear your team. Play your game.</p>
+    </footer>
+
+</body>
+</html>
